@@ -1,5 +1,7 @@
 # 🌊 Gemini_Doubao_remove_watermark - Effortlessly Remove Watermarks from Your Videos
 
+[![SafeSkill 80/100](https://img.shields.io/badge/SafeSkill-80%2F100_Passes%20with%20Notes-yellow)](https://safeskill.dev/scan/timo761-gemini-doubao-remove-watermark)
+
 ## 🌟 Overview
 Welcome to Gemini_Doubao_remove_watermark! This application helps you quickly and easily remove watermarks from your videos, saving you time and effort. This script combines the power of Gemini and Doubao, leading to a smooth experience for your watermark removal needs.
 
